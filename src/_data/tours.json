@@ -5,6 +5,7 @@
     "seoDescription": "A free San Francisco walking tour of the Crissy Field waterfront, led by Eric Friedman of San Francisco City Guides. Maritime history, the living bay, and the stories behind Golden Gate.",
     "eventLocation": { "name": "Crissy Field East Beach", "streetAddress": "Crissy Field East Beach" },
     "cityGuidesUrl": "https://sfcityguides.org/tour/maritime-sf/",
+    "signupUrl": "https://go.walkwitheric.com/maritime",
     "meetAt": {
       "description": "This tour meets at the Crissy Field East Beach at the picnic tables by the changing rooms in the parking lot, not the picnic tables east of the parking lot. I arrive 15 minutes early — please join me!",
       "transit": "MUNI 30 to Broderick St &amp; Jefferson St. Or take the free <a href=\"https://presidio.gov/visit/getting-to-and-around-the-park/presidio-go-shuttle\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--accent); text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">Presidio GO shuttle</a> — exit at the Presidio Community YMCA and walk down the hill, or continue to the Presidio Visitor Center for a bite to eat and a great view before walking to meet us.",
@@ -54,6 +55,7 @@
     "seoDescription": "A free walking tour of San Francisco's Japantown — one of only three remaining in the US — led by Eric Friedman of San Francisco City Guides. Three hidden histories, food culture, and surprising crossovers.",
     "eventLocation": { "name": "Paper Tree", "streetAddress": "1743 Buchanan St" },
     "cityGuidesUrl": "https://sfcityguides.org/tour/japantown/",
+    "signupUrl": "https://go.walkwitheric.com/japantown",
     "meetAt": {
       "description": "Meet at Paper Tree, 1743 Buchanan Street. I arrive 15 minutes early — please join me! Look for me: 6'1\", in a red City Guides jacket.",
       "transit": "38 or 38-R Geary, exit at Laguna — check transit apps for more options",
@@ -112,6 +114,7 @@
     "seoDescription": "A free San Francisco walking tour through the city's economic cycles — Gold Rush to today's AI boom — led by Eric Friedman of San Francisco City Guides. Especially compelling for tech industry groups.",
     "eventLocation": { "name": "Emperor Norton Place (Empire Park)", "streetAddress": "648 Commercial St" },
     "cityGuidesUrl": "https://sfcityguides.org/tour/san-francisco-boom-bust/",
+    "signupUrl": "https://go.walkwitheric.com/boom",
     "meetAt": {
       "description": "Meet at Empire Park, 648 Commercial Street (now known as Emperor Norton Place). I arrive 15 minutes early — please join me! Look for me: 6'1\", in a red City Guides jacket.",
       "transit": "Montgomery Street BART or MUNI — check transit apps for more options",
@@ -159,6 +162,7 @@
     "seoDescription": "A free walking tour of the Japanese Tea Garden in Golden Gate Park, led by Eric Friedman of San Francisco City Guides. Over 130 years of artistry, horticulture, and history in the oldest public Japanese garden outside Japan.",
     "eventLocation": { "name": "Japanese Tea Garden, Golden Gate Park", "streetAddress": "75 Hagiwara Tea Garden Dr" },
     "cityGuidesUrl": "https://sfcityguides.org/tour/japanese-tea-garden/",
+    "signupUrl": "https://go.walkwitheric.com/jtg",
     "admission": {
       "note": "The Garden charges admission for most visitors. San Francisco residents and certain other groups receive free admission at any time; others receive free admission before 10:00 AM on Monday, Wednesday, and Friday. Either way, timed entry tickets are now required for everyone — free or paid. This is separate from our tour, which is free with an optional donation requested.",
       "ticketsUrl": "https://gggp.org/tickets/",
@@ -267,7 +271,7 @@
           "topic": "Brackets in the Bell Tower Gate",
           "description": "Eric F. built a working scale model of the roof-support brackets from the Bell Tower Gate — a marvel of traditional joinery engineering. The project was featured in the newsletter of Kezuroukai, a North American hand-tool woodworking organization.",
           "links": [
-            { "label": "About the project", "url": "https://www.justwood.design" },
+            { "label": "About the project", "url": "https://go.walkwitheric.com/justwood" },
             { "label": "Woodworking newsletter feature", "url": "https://kezuroukai.us/brackets-in-the-bell-tower-gate-at-san-franciscos-japanese-tea-garden/" },
             { "label": "Archived copy", "url": "https://drive.google.com/open?id=1UNHPkDAXgtRuvOwSkFHwe385wBQdRLWu" }
           ]
@@ -317,6 +321,7 @@
     "seoDescription": "A free San Francisco walking tour tracing America's first Black millionaire and the city's forgotten origins, led by Eric Friedman of San Francisco City Guides and author of The Ledger and the Mirror.",
     "eventLocation": { "name": "565 Commercial Street", "streetAddress": "565 Commercial St" },
     "cityGuidesUrl": "https://sfcityguides.org/tour/1840s-san-francisco-and-the-astonishing-legacy-of-americas-first-black-millionaire/",
+    "signupUrl": "https://go.walkwitheric.com/1840s",
     "meetAt": {
       "description": "Meet near 565 Commercial Street, just east of Montgomery, where the location of the original 1850 shoreline is painted in bright colors on the street. Look for me: 6'1\", in a red City Guides jacket. I arrive 15 minutes early — please join me!",
       "transit": "Montgomery Street BART or MUNI — check transit apps for more options",
@@ -368,6 +373,7 @@
     "seoDescription": "A free introductory San Francisco walking tour from the Ferry Building to North Beach, led by Eric Friedman of San Francisco City Guides. The Gold Rush, cable cars, the 1906 earthquake and fires, food culture, and the counterculture — perfect for visitors and newcomers.",
     "eventLocation": { "name": "Harry Bridges Plaza", "streetAddress": "The Embarcadero at Market St" },
     "cityGuidesUrl": "https://sfcityguides.org/tour/welcome-to-san-francisco/",
+    "signupUrl": "https://go.walkwitheric.com/welcome",
     "meetAt": {
       "description": "Meet at Harry Bridges Plaza. It is located along the Embarcadero at the foot of Market Street and is adjacent to the Ferry Building. We will gather directly across the street from the Ferry Building. I arrive 15 minutes early — please join me! Look for me: 6'1\", in a red City Guides jacket.",
       "transit": "Embarcadero BART or MUNI, the F Market &amp; Wharves streetcar, or the ferry — check transit apps for more options",

@@ -69,7 +69,7 @@ title: Walk With Eric
       "name": "Eric Friedman",
       "url": "https://walkwitheric.com"
     },
-    "url": "{{ event.url }}",
+    "url": "{{ event.canonicalUrl }}",
     "image": "https://walkwitheric.com/images/{{ event.slug }}.webp",
     "endDate": "{{ event.startISO | addMinutes(tours[event.slug].durationMinutes) }}",
     "offers": {
@@ -78,7 +78,7 @@ title: Walk With Eric
       "priceCurrency": "USD",
       "availability": "https://schema.org/InStock",
       "validFrom": "2025-01-01",
-      "url": "{{ event.url }}"
+      "url": "{{ event.canonicalUrl }}"
     },
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -216,7 +216,7 @@ title: Walk With Eric
           <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 42px; font-weight: 400; color: var(--ink); margin: 0; line-height: 1.2;">The Tours</h2>
         </header>
 
-        <p style="font-size: 18.75px; font-style: italic; font-weight: 300; color: var(--ink-light); font-family: 'Source Serif 4', Georgia, serif; padding: 0.75rem 0 1rem; border-bottom: 1px solid var(--rule); line-height: 1.7; margin: 0;">All tours run through <a href="https://sfcityguides.org/" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">San Francisco City Guides</a> — a nonprofit program of the San Francisco Public Library. Every walk is free; donations support the program. Private tours are also available — ideal for work groups, family visits, or custom experiences. I lead the tours below, but the full City Guides schedule has outstanding guides across the whole city. Book whatever calls to you.</p>
+        <p style="font-size: 18.75px; font-style: italic; font-weight: 300; color: var(--ink-light); font-family: 'Source Serif 4', Georgia, serif; padding: 0.75rem 0 1rem; border-bottom: 1px solid var(--rule); line-height: 1.7; margin: 0;">All tours run through <a href="https://go.walkwitheric.com/sfcg-home" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">San Francisco City Guides</a> — a nonprofit program of the San Francisco Public Library. Every walk is free; donations support the program. Private tours are also available — ideal for work groups, family visits, or custom experiences. I lead the tours below, but the full City Guides schedule has outstanding guides across the whole city. Book whatever calls to you.</p>
 
       </div>
 
@@ -227,7 +227,7 @@ title: Walk With Eric
         </div>
         <div class="tour-card-text">
           <p class="tour-written-by">Tour written by Eric</p>
-          <h3 class="tour-name"><a href="https://sfcityguides.org/tour/maritime-sf/" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Maritime San Francisco</a></h3>
+          <h3 class="tour-name"><a href="https://go.walkwitheric.com/maritime" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Maritime San Francisco</a></h3>
           <p class="tour-desc">A tour of the City by the Bay that finally gives the Bay its due. History and culture woven together with whatever is actually unfolding in front of us — boardsport athletes, racing sailboats, Coast Guard vessels, fishing boats. I spend a fair amount of time on the water myself, and walkers say it shows.</p>
           <p class="tour-media">Featured by <a href="https://www.latitude38.com/lectronic/2025/09/29/#guided-walk-san-francisco-maritime-past-present" target="_blank" rel="noopener">Latitude 38</a></p>
           {% if schedule.maritime | length %}
@@ -237,7 +237,7 @@ title: Walk With Eric
           </div>
           {% endif %}
           <div class="tour-buttons">
-            <a href="https://sfcityguides.org/tour/maritime-sf/" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
+            <a href="https://go.walkwitheric.com/maritime" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
             <a href="/tours/maritime/" class="btn-tour">Plan Your Tour</a>
           </div>
         </div>
@@ -250,7 +250,7 @@ title: Walk With Eric
         </div>
         <div class="tour-card-text">
           <p class="tour-written-by">Tour written by Eric</p>
-          <h3 class="tour-name"><a href="https://sfcityguides.org/tour/1840s-san-francisco-and-the-astonishing-legacy-of-americas-first-black-millionaire/" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">1840s San Francisco &amp; the Legacy of America's First Black Millionaire</a></h3>
+          <h3 class="tour-name"><a href="https://go.walkwitheric.com/1840s" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">1840s San Francisco &amp; the Legacy of America's First Black Millionaire</a></h3>
           <p class="tour-desc">I built this tour from scratch, hunting through archives for clues about a remarkable and shockingly undervalued figure in California history. The story is intriguing; what subsequent generations did with it no less so. The research also became my book, <a href="/the-ledger-and-the-mirror/" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">The Ledger and the Mirror</a>.</p>
           <p class="tour-media">Featured on <a href="https://www.kalw.org/show/state-bay/2025-08-24/valkyries-vibes-bay-area-unified-americas-first-black-millionaire" target="_blank" rel="noopener">KALW 91.7</a> (segment starts at 44:30) and <a href="https://www.youtube.com/watch?v=_pXELxaVHCI" target="_blank" rel="noopener">CBS Bay Area</a></p>
           {% if schedule['1840s'] | length %}
@@ -260,7 +260,7 @@ title: Walk With Eric
           </div>
           {% endif %}
           <div class="tour-buttons">
-            <a href="https://sfcityguides.org/tour/1840s-san-francisco-and-the-astonishing-legacy-of-americas-first-black-millionaire/" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
+            <a href="https://go.walkwitheric.com/1840s" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
             <a href="/tours/1840s/" class="btn-tour">Plan Your Tour</a>
           </div>
         </div>
@@ -272,7 +272,7 @@ title: Walk With Eric
           <img src="/images/japaneseteagarden.webp" alt="The Japanese Tea Garden, Golden Gate Park" loading="lazy" width="500" height="552">
         </div>
         <div class="tour-card-text">
-          <h3 class="tour-name"><a href="https://sfcityguides.org/tour/japanese-tea-garden/" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Japanese Tea Garden</a></h3>
+          <h3 class="tour-name"><a href="https://go.walkwitheric.com/jtg" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Japanese Tea Garden</a></h3>
           <p class="tour-desc">People who wander in without intending to take a tour often end up staying for the whole experience. The oldest continuously operating public Japanese garden outside of Japan, the Garden was created for the 1894 Midwinter Fair. Over the more than 130 years that followed, the Garden evolved through layers of artistry, revision, and care — while also carrying the scars of one of the darkest chapters in American history. It is transformed when someone shows you how to read it: botany, history, horticulture, spiritual depth, and the iconic structures that will earn their place in your memory and photo stream.</p>
           <aside class="tour-bracket-aside">This Garden and I go deeper than the tours. After studying the Main Gate's traditional bracket system—the interlocking wooden supports that carry and articulate the roof, a hallmark of East Asian temple architecture—I built a scale model of one of its roof brackets — displayed at the Garden and at the Kezuroukai woodworking gathering. The project and photos are <a href="https://justwood.design/work/tokyo-bracket/" target="_blank" rel="noopener">on my woodworking site</a>.</aside>
           {% if schedule.japaneseteagarden | length %}
@@ -282,7 +282,7 @@ title: Walk With Eric
           </div>
           {% endif %}
           <div class="tour-buttons">
-            <a href="https://sfcityguides.org/tour/japanese-tea-garden/" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
+            <a href="https://go.walkwitheric.com/jtg" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
             <a href="/tours/japaneseteagarden/" class="btn-tour">Plan Your Tour</a>
           </div>
         </div>
@@ -294,7 +294,7 @@ title: Walk With Eric
           <img src="/images/boomandbust.webp" alt="San Francisco Financial District" loading="lazy" width="500" height="522">
         </div>
         <div class="tour-card-text">
-          <h3 class="tour-name"><a href="https://sfcityguides.org/tour/san-francisco-boom-bust/" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Boom and Bust</a></h3>
+          <h3 class="tour-name"><a href="https://go.walkwitheric.com/boom" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Boom and Bust</a></h3>
           <p class="tour-desc">Gold Rush. Silver Rush. Dot Com. Today's AI boom. The plummets into panic, racial violence, and displacement. A sweeping yet focused look at the city's economic rhythms from the 1840s to today — history that rhymes loudly with the present. As a veteran of the tech industry, I bring particular insight into how that sector has shaped and continues to shape the region. Especially compelling as a private tour for work groups.</p>
           <p class="tour-media">Featured on <a href="https://www.kalw.org/show/state-bay/2026-08-03/preparing-for-extreme-heat-should-sf-create-a-public-bank-sf-boom-bust" target="_blank" rel="noopener">KALW 91.7</a> (segment starts at 41:30)</p>
           {% if schedule.boomandbust | length %}
@@ -304,7 +304,7 @@ title: Walk With Eric
           </div>
           {% endif %}
           <div class="tour-buttons">
-            <a href="https://sfcityguides.org/tour/san-francisco-boom-bust/" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
+            <a href="https://go.walkwitheric.com/boom" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
             <a href="/tours/boomandbust/" class="btn-tour">Plan Your Tour</a>
           </div>
         </div>
@@ -316,7 +316,7 @@ title: Walk With Eric
           <img src="/images/japantown.webp" alt="Japantown, San Francisco" loading="lazy" width="500" height="636">
         </div>
         <div class="tour-card-text">
-          <h3 class="tour-name"><a href="https://sfcityguides.org/tour/japantown/" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Japantown</a></h3>
+          <h3 class="tour-name"><a href="https://go.walkwitheric.com/japantown" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Japantown</a></h3>
           <p class="tour-desc">San Francisco's Japantown — one of only three remaining in the US, and the largest and oldest — is also the city's most layered neighborhood, once called "the Little United Nations." Jewish, Japanese, and Black American communities each made a home here, in a neighborhood always already in flux. Food culture, public art, comparative religions, and surprising cultural crossovers. Lots of good places to eat nearby too.</p>
           {% if schedule.japantown | length %}
           <div style="margin: 0.5rem 0 0.75rem;">
@@ -325,7 +325,7 @@ title: Walk With Eric
           </div>
           {% endif %}
           <div class="tour-buttons">
-            <a href="https://sfcityguides.org/tour/japantown/" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
+            <a href="https://go.walkwitheric.com/japantown" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
             <a href="/tours/japantown/" class="btn-tour">Plan Your Tour</a>
           </div>
         </div>
@@ -338,7 +338,7 @@ title: Walk With Eric
           <p style="font-size: 12px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-light); text-align: right; margin: 0.3rem 0.5rem 0;">Photo: <a href="https://commons.wikimedia.org/w/index.php?curid=60638026" target="_blank" rel="noopener" style="color: var(--ink-light);">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="color: var(--ink-light);">CC BY-SA 4.0</a></p>
         </div>
         <div class="tour-card-text">
-          <h3 class="tour-name"><a href="https://sfcityguides.org/tour/welcome-to-san-francisco/" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Welcome to San Francisco</a></h3>
+          <h3 class="tour-name"><a href="https://go.walkwitheric.com/welcome" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Welcome to San Francisco</a></h3>
           <p class="tour-desc">This tour is perfect for anyone eager to gain a comprehensive view of San Francisco. From the historic Ferry Building to North Beach, San Francisco's lively "Little Italy": the Gold Rush, cable cars, the 1906 earthquake and fires, food culture, and the counterculture. Come experience the allure of this incredible city and see for yourself why San Francisco captures hearts!</p>
           {% if schedule.welcometosf | length %}
           <div style="margin: 0.5rem 0 0.75rem;">
@@ -347,7 +347,7 @@ title: Walk With Eric
           </div>
           {% endif %}
           <div class="tour-buttons">
-            <a href="https://sfcityguides.org/tour/welcome-to-san-francisco/" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
+            <a href="https://go.walkwitheric.com/welcome" target="_blank" rel="noopener" class="btn-tour">Book Your Tour</a>
             <a href="/tours/welcometosf/" class="btn-tour">Plan Your Tour</a>
           </div>
         </div>
@@ -369,7 +369,7 @@ title: Walk With Eric
         </div>
         {% endif %}
 
-        <p style="font-size: 18.75px; font-style: italic; font-weight: 300; color: var(--ink-light); font-family: 'Source Serif 4', Georgia, serif; margin: 0; line-height: 1.7;">Don't see a time that works? I may add dates soon — check back. In the meantime, you can join another excellent guide through <a href="https://sfcityguides.org/" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">San Francisco City Guides</a>.</p>
+        <p style="font-size: 18.75px; font-style: italic; font-weight: 300; color: var(--ink-light); font-family: 'Source Serif 4', Georgia, serif; margin: 0; line-height: 1.7;">Don't see a time that works? I may add dates soon — check back. In the meantime, you can join another excellent guide through <a href="https://go.walkwitheric.com/sfcg-home" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">San Francisco City Guides</a>.</p>
       </div>
     </div>
 
@@ -378,7 +378,7 @@ title: Walk With Eric
       <div class="mob-pad" style="padding-left: 4rem; padding-right: 4rem;">
         <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--ink-mid); font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; margin: 0 0 0.5rem;">Beyond the Tour</p>
         <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 30px; font-weight: 400; color: var(--ink); margin: 0 0 1rem; line-height: 1.2;">When I'm not walking</h2>
-        <p style="font-size: 18.75px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 300; color: var(--ink-mid); line-height: 1.8; margin: 0 0 0.9rem;">I'm a Berkeley-based artist, craftsman, and writer. I design and build furniture, lighting, and sculptural objects, with a focus on precision joinery and material integrity. My work lives at <a href="https://justwood.design" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(139,58,26,0.3);">justwood.design</a>. I enjoy drawing and painting in various media. I spend as much time as possible in, on, and under the water.</p>
+        <p style="font-size: 18.75px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 300; color: var(--ink-mid); line-height: 1.8; margin: 0 0 0.9rem;">I'm a Berkeley-based artist, craftsman, and writer. I design and build furniture, lighting, and sculptural objects, with a focus on precision joinery and material integrity. My work lives at <a href="https://go.walkwitheric.com/justwood" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(139,58,26,0.3);">justwood.design</a>. I enjoy drawing and painting in various media. I spend as much time as possible in, on, and under the water.</p>
         <p style="font-size: 18.75px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 300; color: var(--ink-mid); line-height: 1.8; margin: 0;">The same impulse drives all of it: curiosity about how things come together, and why they matter.</p>
       </div>
     </section>
@@ -390,12 +390,12 @@ title: Walk With Eric
     <div class="mob-pad" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 2rem 4rem;">
       <p style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: rgba(245,240,232,0.45); font-family: 'Source Serif 4', Georgia, serif; margin: 0;">There's always another story around the corner. Come find it.</p>
       <nav style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center;" aria-label="Footer links">
-        <a href="https://instagram.com/ericofberkeley" target="_blank" rel="noopener" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--parchment); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Instagram</a>
+        <a href="https://go.walkwitheric.com/ig" target="_blank" rel="noopener" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--parchment); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Instagram</a>
         <span x-data="emailLink()" style="display: contents;">
           <a :href="href()" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--parchment); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease; cursor: pointer;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Email</a>
         </span>
         <a href="/" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--parchment); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Walk With Eric</a>
-        <a href="https://justwood.design" target="_blank" rel="noopener" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--parchment); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Just Wood</a>
+        <a href="https://go.walkwitheric.com/justwood" target="_blank" rel="noopener" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--parchment); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Just Wood</a>
       </nav>
     </div>
   </footer>

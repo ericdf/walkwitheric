@@ -32,6 +32,15 @@ const TOUR_URLS = {
   welcometosf: 'https://sfcityguides.org/tour/welcome-to-san-francisco/',
 };
 
+const TOUR_SIGNUP_URLS = {
+  maritime: 'https://go.walkwitheric.com/maritime',
+  '1840s': 'https://go.walkwitheric.com/1840s',
+  japaneseteagarden: 'https://go.walkwitheric.com/jtg',
+  japantown: 'https://go.walkwitheric.com/japantown',
+  boomandbust: 'https://go.walkwitheric.com/boom',
+  welcometosf: 'https://go.walkwitheric.com/welcome',
+};
+
 function fetchUrl(url) {
   return new Promise((resolve, reject) => {
     https.get(url, (res) => {
@@ -106,7 +115,7 @@ async function main() {
     if (!date || date < now || date > cutoff) continue;
 
     byTour[slug].push({ iso: date.toISOString(), display: formatDisplay(date) });
-    allEvents.push({ iso: date.toISOString(), display: formatDisplay(date), slug, label: TOUR_LABELS[slug], url: TOUR_URLS[slug] });
+    allEvents.push({ iso: date.toISOString(), display: formatDisplay(date), slug, label: TOUR_LABELS[slug], url: TOUR_SIGNUP_URLS[slug], canonicalUrl: TOUR_URLS[slug] });
   }
 
   // Sort and flatten
@@ -116,7 +125,7 @@ async function main() {
   }
 
   allEvents.sort((a, b) => a.iso.localeCompare(b.iso));
-  const all = allEvents.map((e) => ({ display: e.display, label: e.label, url: e.url, slug: e.slug, startISO: e.iso }));
+  const all = allEvents.map((e) => ({ display: e.display, label: e.label, url: e.url, canonicalUrl: e.canonicalUrl, slug: e.slug, startISO: e.iso }));
 
   const schedule = { ...byTour, all, generated: new Date().toISOString() };
 
