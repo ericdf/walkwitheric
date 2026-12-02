@@ -25,6 +25,12 @@ module.exports = function(eleventyConfig) {
     return d.toISOString();
   });
 
+  // Start time (ISO) for one of a tour's display dates, looked up in schedule.all.
+  eleventyConfig.addFilter("walkStart", (events, slug, display) => {
+    const event = events.find(e => e.slug === slug && e.display === display);
+    return event ? event.startISO : "";
+  });
+
   // Rewrite root-relative paths when deploying to a subpath (e.g. GitHub Pages).
   // Set ELEVENTY_BASE=/walkwitheric in CI; unset (or leave empty) for custom domain.
   const base = (process.env.ELEVENTY_BASE || '').replace(/\/$/, '');

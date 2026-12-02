@@ -233,9 +233,9 @@ title: Walk With Eric
           <p class="tour-desc">A tour of the City by the Bay that finally gives the Bay its due. History and culture woven together with whatever is actually unfolding in front of us — boardsport athletes, racing sailboats, Coast Guard vessels, fishing boats. I spend a fair amount of time on the water myself, and walkers say it shows.</p>
           <p class="tour-media">Featured by <a href="https://www.latitude38.com/lectronic/2025/09/29/#guided-walk-san-francisco-maritime-past-present" target="_blank" rel="noopener">Latitude 38</a></p>
           {% if schedule.maritime | length %}
-          <div style="margin: 0.5rem 0 0.75rem;">
+          <div data-walks style="margin: 0.5rem 0 0.75rem;">
             <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-family: 'Source Serif 4', Georgia, serif; margin: 0 0 0.3rem;">Upcoming</p>
-            {% for d in schedule.maritime %}<p style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
+            {% for d in schedule.maritime %}<p data-start="{{ schedule.all | walkStart('maritime', d) }}" style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
           </div>
           {% endif %}
           <div class="tour-buttons">
@@ -256,9 +256,9 @@ title: Walk With Eric
           <p class="tour-desc">I built this tour from scratch, hunting through archives for clues about a remarkable and shockingly undervalued figure in California history. The story is intriguing; what subsequent generations did with it no less so. The research also became my book, <a href="/the-ledger-and-the-mirror/" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">The Ledger and the Mirror</a>.</p>
           <p class="tour-media">Featured on <a href="https://www.kalw.org/show/state-bay/2025-08-24/valkyries-vibes-bay-area-unified-americas-first-black-millionaire" target="_blank" rel="noopener">KALW 91.7</a> (segment starts at 44:30) and <a href="https://www.youtube.com/watch?v=_pXELxaVHCI" target="_blank" rel="noopener">CBS Bay Area</a></p>
           {% if schedule['1840s'] | length %}
-          <div style="margin: 0.5rem 0 0.75rem;">
+          <div data-walks style="margin: 0.5rem 0 0.75rem;">
             <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-family: 'Source Serif 4', Georgia, serif; margin: 0 0 0.3rem;">Upcoming</p>
-            {% for d in schedule['1840s'] %}<p style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
+            {% for d in schedule['1840s'] %}<p data-start="{{ schedule.all | walkStart('1840s', d) }}" style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
           </div>
           {% endif %}
           <div class="tour-buttons">
@@ -278,9 +278,9 @@ title: Walk With Eric
           <p class="tour-desc">People who wander in without intending to take a tour often end up staying for the whole experience. The oldest continuously operating public Japanese garden outside of Japan, the Garden was created for the 1894 Midwinter Fair. Over the more than 130 years that followed, the Garden evolved through layers of artistry, revision, and care — while also carrying the scars of one of the darkest chapters in American history. It is transformed when someone shows you how to read it: botany, history, horticulture, spiritual depth, and the iconic structures that will earn their place in your memory and photo stream.</p>
           <aside class="tour-bracket-aside">This Garden and I go deeper than the tours. After studying the Main Gate's traditional bracket system—the interlocking wooden supports that carry and articulate the roof, a hallmark of East Asian temple architecture—I built a scale model of one of its roof brackets — displayed at the Garden and at the Kezuroukai woodworking gathering. The project and photos are <a href="https://justwood.design/work/tokyo-bracket/" target="_blank" rel="noopener">on my woodworking site</a>.</aside>
           {% if schedule.japaneseteagarden | length %}
-          <div style="margin: 0.5rem 0 0.75rem;">
+          <div data-walks style="margin: 0.5rem 0 0.75rem;">
             <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-family: 'Source Serif 4', Georgia, serif; margin: 0 0 0.3rem;">Upcoming</p>
-            {% for d in schedule.japaneseteagarden %}<p style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
+            {% for d in schedule.japaneseteagarden %}<p data-start="{{ schedule.all | walkStart('japaneseteagarden', d) }}" style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
           </div>
           {% endif %}
           <div class="tour-buttons">
@@ -300,9 +300,9 @@ title: Walk With Eric
           <p class="tour-desc">Gold Rush. Silver Rush. Dot Com. Today's AI boom. The plummets into panic, racial violence, and displacement. A sweeping yet focused look at the city's economic rhythms from the 1840s to today — history that rhymes loudly with the present. As a veteran of the tech industry, I bring particular insight into how that sector has shaped and continues to shape the region. Especially compelling as a private tour for work groups.</p>
           <p class="tour-media">Featured on <a href="https://www.kalw.org/show/state-bay/2026-08-03/preparing-for-extreme-heat-should-sf-create-a-public-bank-sf-boom-bust" target="_blank" rel="noopener">KALW 91.7</a> (segment starts at 41:30)</p>
           {% if schedule.boomandbust | length %}
-          <div style="margin: 0.5rem 0 0.75rem;">
+          <div data-walks style="margin: 0.5rem 0 0.75rem;">
             <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-family: 'Source Serif 4', Georgia, serif; margin: 0 0 0.3rem;">Upcoming</p>
-            {% for d in schedule.boomandbust %}<p style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
+            {% for d in schedule.boomandbust %}<p data-start="{{ schedule.all | walkStart('boomandbust', d) }}" style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
           </div>
           {% endif %}
           <div class="tour-buttons">
@@ -321,9 +321,9 @@ title: Walk With Eric
           <h3 class="tour-name"><a href="https://go.walkwitheric.com/japantown" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Japantown</a></h3>
           <p class="tour-desc">San Francisco's Japantown — one of only three remaining in the US, and the largest and oldest — is also the city's most layered neighborhood, once called "the Little United Nations." Jewish, Japanese, and Black American communities each made a home here, in a neighborhood always already in flux. Food culture, public art, comparative religions, and surprising cultural crossovers. Lots of good places to eat nearby too.</p>
           {% if schedule.japantown | length %}
-          <div style="margin: 0.5rem 0 0.75rem;">
+          <div data-walks style="margin: 0.5rem 0 0.75rem;">
             <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-family: 'Source Serif 4', Georgia, serif; margin: 0 0 0.3rem;">Upcoming</p>
-            {% for d in schedule.japantown %}<p style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
+            {% for d in schedule.japantown %}<p data-start="{{ schedule.all | walkStart('japantown', d) }}" style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
           </div>
           {% endif %}
           <div class="tour-buttons">
@@ -343,9 +343,9 @@ title: Walk With Eric
           <h3 class="tour-name"><a href="https://go.walkwitheric.com/welcome" target="_blank" rel="noopener" style="color: var(--ink); text-decoration: none;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color='var(--ink)'">Welcome to San Francisco</a></h3>
           <p class="tour-desc">This tour is perfect for anyone eager to gain a comprehensive view of San Francisco. From the historic Ferry Building to North Beach, San Francisco's lively "Little Italy": the Gold Rush, cable cars, the 1906 earthquake and fires, food culture, and the counterculture. Come experience the allure of this incredible city and see for yourself why San Francisco captures hearts!</p>
           {% if schedule.welcometosf | length %}
-          <div style="margin: 0.5rem 0 0.75rem;">
+          <div data-walks style="margin: 0.5rem 0 0.75rem;">
             <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-family: 'Source Serif 4', Georgia, serif; margin: 0 0 0.3rem;">Upcoming</p>
-            {% for d in schedule.welcometosf %}<p style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
+            {% for d in schedule.welcometosf %}<p data-start="{{ schedule.all | walkStart('welcometosf', d) }}" style="font-size: 16px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0 0 0.15rem;">{{ d }}</p>{% endfor %}
           </div>
           {% endif %}
           <div class="tour-buttons">
@@ -364,9 +364,9 @@ title: Walk With Eric
         <p style="font-size: 18.75px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 300; color: var(--ink-mid); line-height: 1.7; margin: 0 0 1rem;">My personal tour calendar shows exactly when I'm leading — but you'll need to head to the San Francisco City Guides website to book. Once there, look for Eric F. on the schedule.</p>
 
         {% if schedule.all | length %}
-        <div style="margin-bottom: 1rem;">
+        <div data-walks style="margin-bottom: 1rem;">
           {% for event in schedule.all %}
-          <p style="font-size: 18.75px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0.2rem 0;">{{ event.display }} — <a href="{{ event.url }}" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">{{ event.label }}</a></p>
+          <p data-start="{{ event.startISO }}" style="font-size: 18.75px; font-family: 'Source Serif 4', Georgia, serif; color: var(--ink-mid); margin: 0.2rem 0;">{{ event.display }} — <a href="{{ event.url }}" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">{{ event.label }}</a></p>
           {% endfor %}
         </div>
         {% endif %}
@@ -467,6 +467,7 @@ title: Walk With Eric
       }
     }
   </script>
+{% include "hide-started-walks.njk" %}
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bb0e188fbc6c44b3b9d4d3ff477178fa"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

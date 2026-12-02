@@ -1,0 +1,9 @@
+  <script>
+    // The schedule is built once a day, so hide walks that have started since then.
+    document.querySelectorAll('[data-walks]').forEach(list => {
+      list.querySelectorAll('[data-start]').forEach(el => {
+        if (new Date(el.dataset.start) <= new Date()) el.remove();
+      });
+      if (!list.querySelector('[data-start]')) list.remove();
+    });
+  </script>
