@@ -11,7 +11,7 @@
       "transit": "MUNI 30 to Broderick St &amp; Jefferson St. Or take the free <a href=\"https://presidio.gov/visit/getting-to-and-around-the-park/presidio-go-shuttle\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--accent); text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">Presidio GO shuttle</a> — exit at the Presidio Community YMCA and walk down the hill, or continue to the Presidio Visitor Center for a bite to eat and a great view before walking to meet us.",
       "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=37.805606,-122.451591",
       "locationImage": "/images/tours/maritime-location.webp",
-      "locationImageAlt": "Jim, a San Francisco City Guides guide in a red jacket, pointing to the picnic tables by the changing rooms at Crissy Field East Beach, with the Golden Gate Bridge behind",
+      "locationImageAlt": "The picnic tables by the changing rooms at Crissy Field East Beach, where the tour meets, with the Golden Gate Bridge behind",
       "staticMapImage": "/images/tours/maritime-map.webp"
     },
     "endAt": "Picnic tables closer to the marina",
@@ -112,13 +112,13 @@
     "title": "Boom and Bust",
     "slug": "boomandbust",
     "seoDescription": "A free San Francisco walking tour through the city's economic cycles — Gold Rush to today's AI boom — led by Eric Friedman of San Francisco City Guides. Especially compelling for tech industry groups.",
-    "eventLocation": { "name": "Emperor Norton Place (Empire Park)", "streetAddress": "648 Commercial St" },
+    "eventLocation": { "name": "Emperor Norton Place (Empire Park)", "streetAddress": "642 Commercial St" },
     "cityGuidesUrl": "https://sfcityguides.org/tour/san-francisco-boom-bust/",
     "signupUrl": "https://go.walkwitheric.com/boom",
     "meetAt": {
-      "description": "Meet at Empire Park, 648 Commercial Street (now known as Emperor Norton Place). I arrive 15 minutes early — please join me! Look for me: 6'1\", in a red City Guides jacket.",
+      "description": "Meet at Empire Park, 642 Commercial Street (now known as Emperor Norton Place). I arrive 15 minutes early — please join me! Look for me: 6'1\", in a red City Guides jacket.",
       "transit": "Montgomery Street BART or MUNI — check transit apps for more options",
-      "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=648+Commercial+St,San+Francisco,CA",
+      "mapsUrl": "https://www.google.com/maps/dir/?api=1&destination=642+Commercial+St,San+Francisco,CA",
       "locationImage": "/images/tours/boomandbust-location.webp",
       "staticMapImage": "/images/tours/boomandbust-map.webp"
     },

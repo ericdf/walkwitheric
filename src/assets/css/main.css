@@ -88,9 +88,10 @@
   background-color: #6B2E2E;
   color: #ffffff;
 }
-.retailer-badge-citylights {
-  background-color: #1A1A1A;
-  color: #ffffff;
+.retailer-badge-library {
+  background-color: var(--parchment-deep);
+  color: var(--ink);
+  white-space: nowrap;
 }
 
 /* ===================== STICKY BAR ===================== */
