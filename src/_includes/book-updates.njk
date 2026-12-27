@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:image" content="https://walkwitheric.com/images/latm-front-cover.webp">
+  <meta property="og:url" content="https://walkwitheric.com{{ page.url }}">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ title }}">
+  <meta name="twitter:description" content="{{ description }}">
+  <meta name="twitter:image" content="https://walkwitheric.com/images/latm-front-cover.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&display=swap"></noscript>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="canonical" href="https://walkwitheric.com{{ page.url }}">
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <style>
+    .updates { max-width: 780px; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; font-size: 18.75px; line-height: 1.85; color: rgba(245,240,232,0.85); overflow-wrap: break-word; }
+    .updates h1, .updates h2, .updates h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 400; color: var(--parchment); line-height: 1.25; }
+    .updates h1 { font-size: clamp(32px, 6vw, 44px); margin: 0 0 1.5rem; }
+    .updates h2 { font-size: clamp(26px, 4.5vw, 32px); margin: 0 0 0.4rem; }
+    .updates h3 { font-size: 23px; font-style: italic; margin: 2.5rem 0 0.9rem; }
+    .updates p { margin: 0 0 1.1rem; }
+    .updates h2 + p { color: rgba(245,240,232,0.6); margin-bottom: 1.5rem; }
+    .updates hr { border: none; border-top: 1px solid rgba(245,240,232,0.15); margin: 2.5rem 0; }
+    .updates blockquote { border-left: 3px solid var(--gold); margin: 1.5rem 0; padding: 0.2rem 0 0.2rem 1.4rem; color: var(--parchment); }
+    .updates blockquote p:last-child { margin-bottom: 0; }
+    .updates a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    .updates a:hover { color: var(--parchment); }
+    .updates figure { margin: 2rem 0; }
+    .updates figure img { display: block; width: 100%; height: auto; }
+    .updates figcaption { font-size: 15px; font-style: italic; line-height: 1.6; color: rgba(245,240,232,0.6); margin-top: 0.75rem; }
+    .updates ul { list-style: disc; margin: 0; padding-left: 1.25rem; font-size: 17px; line-height: 1.7; }
+    .updates li { margin-bottom: 0.6rem; }
+  </style>
+</head>
+<body style="background-color: var(--ink); color: var(--parchment); padding-top: 42px;">
+
+  <!-- ===================== STICKY BAR ===================== -->
+  <div class="sticky-nav" style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: var(--parchment); border-bottom: 1px solid rgba(42,33,24,0.15); padding: 0.6rem 3rem; display: flex; justify-content: space-between; align-items: center;">
+    <a
+      href="/the-ledger-and-the-mirror/"
+      style="font-family: 'Source Serif 4', Georgia, serif; font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink); text-decoration: none; white-space: nowrap; justify-self: start; transition: font-size 0.15s ease;"
+      onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'"
+    ><span style="font-size: 14px; vertical-align: middle;">←</span> Back to the book</a>
+    <a
+      href="/the-ledger-and-the-mirror/#how-to-order"
+      style="font-family: 'Source Serif 4', Georgia, serif; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink); text-decoration: none; white-space: nowrap; transition: font-size 0.15s ease;"
+      onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'"
+    >Order</a>
+  </div>
+
+  <main>
+    <article class="updates">
+      <h1>Updates to <em>The Ledger and the Mirror</em></h1>
+      {{ content | replace('<a href="https://', '<a target="_blank" rel="noopener" href="https://') | safe }}
+      <hr>
+      <p><a href="/the-ledger-and-the-mirror/">← Back to the book</a></p>
+    </article>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer style="background: var(--parchment);">
+    <div class="mob-pad" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 2rem 4rem;">
+      <p style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink-mid); font-family: 'Source Serif 4', Georgia, serif; margin: 0;">There's always another story around the corner. Come find it.</p>
+      <nav style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center;" aria-label="Footer links">
+        <a href="https://go.walkwitheric.com/ig" target="_blank" rel="noopener" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Instagram</a>
+        <span x-data="emailLink()" style="display: contents;">
+          <a :href="href()" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease; cursor: pointer;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Email</a>
+        </span>
+        <a href="/" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Walk With Eric</a>
+        <a href="https://go.walkwitheric.com/justwood" target="_blank" rel="noopener" style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--ink); text-decoration: none; font-family: 'Source Serif 4', Georgia, serif; transition: font-size 0.15s ease;" onmouseenter="this.style.fontSize='14px'" onmouseleave="this.style.fontSize='12px'">Just Wood</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    function emailLink() {
+      return {
+        href() {
+          const u = 'eric';
+          const d = 'walkwitheric' + String.fromCharCode(46) + 'com';
+          return 'mailto:' + u + String.fromCharCode(64) + d;
+        }
+      }
+    }
+  </script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bb0e188fbc6c44b3b9d4d3ff477178fa"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
