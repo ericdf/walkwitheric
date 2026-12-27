@@ -24,6 +24,10 @@ Since publication, I have had the pleasure of meeting Thor Kaslofsky, a descenda
 
 The family history that emerges encompasses Hanover, Mecklenburg, Copenhagen, Stockholm and Kiel, in the duchy of Holstein. My speculation about the geographical and cultural origins of the Leidesdorff family appears to have been well founded.
 
+Even the designation “Danish” requires some unpacking. Readers inclined to impose modern national identities on the inhabitants of these territories might recall Lord Palmerston’s celebrated observation about the Schleswig-Holstein question. Only three people, he is said to have remarked, had ever understood it: “the Prince Consort, who is dead—a German professor, who has gone mad—and I, who have forgotten all about it.”
+
+The religious history of the family presents complexities of its own.
+
 William’s paternal grandparents, Alexander Nathan Leidesdorff and Göthilda Magnus, were both born into Jewish families.
 
 In the original baptismal register of Södertälje, Sweden, I located the following entry, translated here from the Swedish:
@@ -35,7 +39,7 @@ In the original baptismal register of Södertälje, Sweden, I located the follow
   <figcaption>Stockholms stadsarkiv, Södertälje kyrkoarkiv, Födelse- och dopböcker, SE/SSA/1572/C I/2 (1774–1804), p. 160.</figcaption>
 </figure>
 
-The eldest of these children, Nathanaël, appears to be the man we subsequently encounter in St. Croix under variations of the names William, Wilhelm and Alexander — the father of our San Francisco merchant.
+The eldest of these children, Nathanaël, appears to be the man we subsequently encounter in St. Croix under variations of the names William, Wilhelm and Alexander—the father of our San Francisco merchant.
 
 He was about eight years old at the time of his baptism. His son William would be born twenty years later and baptized into the Lutheran Church.
 
