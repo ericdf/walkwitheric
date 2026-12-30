@@ -1,9 +1,14 @@
 {
   "maritime": [],
   "1840s": [
-    "Thu, Feb 4 · 10:00 AM"
+    "Mon, Jan 18 · 11:00 AM",
+    "Thu, Feb 4 · 10:00 AM",
+    "Fri, Feb 26 · 2:00 PM"
   ],
-  "japaneseteagarden": [],
+  "japaneseteagarden": [
+    "Fri, Feb 19 · 9:30 AM",
+    "Fri, Feb 26 · 9:30 AM"
+  ],
   "japantown": [
     "Thu, Feb 4 · 2:00 PM"
   ],
@@ -21,6 +26,14 @@
       "canonicalUrl": "https://sfcityguides.org/tour/welcome-to-san-francisco/",
       "slug": "welcometosf",
       "startISO": "2027-01-11T19:00:00.000Z"
+    },
+    {
+      "display": "Mon, Jan 18 · 11:00 AM",
+      "label": "1840s San Francisco",
+      "url": "https://go.walkwitheric.com/1840s",
+      "canonicalUrl": "https://sfcityguides.org/tour/1840s-san-francisco-and-the-astonishing-legacy-of-americas-first-black-millionaire/",
+      "slug": "1840s",
+      "startISO": "2027-01-18T19:00:00.000Z"
     },
     {
       "display": "Mon, Jan 18 · 2:00 PM",
@@ -45,7 +58,31 @@
       "canonicalUrl": "https://sfcityguides.org/tour/japantown/",
       "slug": "japantown",
       "startISO": "2027-02-04T22:00:00.000Z"
+    },
+    {
+      "display": "Fri, Feb 19 · 9:30 AM",
+      "label": "Japanese Tea Garden",
+      "url": "https://go.walkwitheric.com/jtg",
+      "canonicalUrl": "https://sfcityguides.org/tour/japanese-tea-garden/",
+      "slug": "japaneseteagarden",
+      "startISO": "2027-02-19T17:30:00.000Z"
+    },
+    {
+      "display": "Fri, Feb 26 · 9:30 AM",
+      "label": "Japanese Tea Garden",
+      "url": "https://go.walkwitheric.com/jtg",
+      "canonicalUrl": "https://sfcityguides.org/tour/japanese-tea-garden/",
+      "slug": "japaneseteagarden",
+      "startISO": "2027-02-26T17:30:00.000Z"
+    },
+    {
+      "display": "Fri, Feb 26 · 2:00 PM",
+      "label": "1840s San Francisco",
+      "url": "https://go.walkwitheric.com/1840s",
+      "canonicalUrl": "https://sfcityguides.org/tour/1840s-san-francisco-and-the-astonishing-legacy-of-americas-first-black-millionaire/",
+      "slug": "1840s",
+      "startISO": "2027-02-26T22:00:00.000Z"
     }
   ],
-  "generated": "2026-12-29T20:38:45.895Z"
+  "generated": "2026-12-30T20:04:38.792Z"
 }
